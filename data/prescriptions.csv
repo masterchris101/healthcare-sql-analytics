@@ -1,0 +1,11 @@
+prescription_id,patient_id,provider_id,medication,fill_date
+1001,1,102,Atorvastatin,2025-10-02
+1002,2,101,Lisinopril,2025-10-03
+1003,3,104,Metformin,2025-10-05
+1004,4,102,Sertraline,2025-10-06
+1005,5,103,Letrozole,2025-10-08
+1006,6,104,Amoxicillin,2025-10-09
+1007,7,101,Losartan,2025-10-10
+1008,8,102,Omeprazole,2025-10-12
+1009,2,104,Metformin,2025-11-01
+1010,5,104,Insulin,2025-11-03
